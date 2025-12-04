@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainbow Monsters</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="crosshair" id="crosshair"></div>
+
+    <div class="game-container">
+        <h1>Rainbow Monsters 👾</h1>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div class="hud">
+            <div class="hud-item">⭐ Skor: <span id="kills">0</span></div>
+            <div class="hud-item">🌊 Level: <span id="wave">1</span></div>
+            <div class="hud-item">❤️ HP: <span id="health">100</span></div>
+        </div>
+
+        <div class="ammo-bar">
+            <div class="ammo-display">
+                🎯 <span id="ammo">60</span> / <span id="totalAmmo">100</span>
+            </div>
+            <div class="reload-text" id="reloadText" style="display: none;">
+                Tekan R untuk Reload!
+            </div>
+        </div>
+
+        <div class="wave-warning" id="waveWarning"></div>
+
+        <div class="start-screen" id="startScreen">
+            <h2>Rainbow Monsters👾</h2>
+            <div class="instructions">
+                📌 <strong>KONTROL:</strong><br>
+                • Arahkan mouse untuk bidik<br>
+                • Klik untuk menembak<br>
+                • R untuk reload<br><br>
+                🎯 <strong>TUJUAN:</strong><br>
+                • Tembak monster sebelum mereka sampai!<br>
+                • Bertahan selama mungkin<br>
+                • Setiap level makin susah!
+            </div>
+            <button class="btn" onclick="startGame()">Mulai Game</button>
+        </div>
+
+        <div class="game-over-screen" id="gameOverScreen">
+            <h2>🎮 Game Selesai 🎮</h2>
+            <p style="color: #2b2a2a; font-size: 1.5em; margin: 15px 0;">
+                Skor Akhir: <span id="finalKills" style="color: #201f1e;">0</span>
+            </p>
+            <p style="color: #2b2a2a; font-size: 1.5em; margin: 15px 0;">
+                Level Tertinggi: <span id="finalWave" style="color: #201f1e;">0</span>
+            </p>
+            <button class="btn" onclick="restartGame()">Main Lagi</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
